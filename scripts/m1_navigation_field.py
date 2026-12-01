@@ -1,4 +1,5 @@
 """Milestone 1 — map the navigation field and prove the routine is right."""
+"""Authors: Jamison Wood, Quentin Hamilton"""
 
 import _bootstrap  # noqa: F401
 from _bootstrap import FIGDIR
