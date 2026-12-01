@@ -1,4 +1,5 @@
 """Milestone 4 — impedance, power split, lesion, and the refinement study."""
+"""Authors: Jamison Wood, Quentin Hamilton"""
 
 import _bootstrap  # noqa: F401
 from _bootstrap import FIGDIR
