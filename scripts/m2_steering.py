@@ -1,5 +1,4 @@
 """Milestone 2 — how far the field can actually bend the tip."""
-"""Authors: Jamison Wood, Quentin Hamilton"""
 
 import _bootstrap  # noqa: F401
 from _bootstrap import FIGDIR
