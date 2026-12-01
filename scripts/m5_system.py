@@ -1,5 +1,4 @@
 """Milestone 5 — chain the four links and sweep the design."""
-"""Authors: Jamison Wood, Quentin Hamilton"""
 
 import _bootstrap  # noqa: F401
 from _bootstrap import FIGDIR
