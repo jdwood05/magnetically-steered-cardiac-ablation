@@ -11,7 +11,7 @@ How to work:  write one function, then run
 which tells you, in English, which of the six Milestone 1 checks pass.
 """
 
-# Course team: Jamison Wood, [add remaining group members]
+# Course team: Jamison Wood, Quentin Hamilton
 
 import numpy as np
 
