@@ -1,0 +1,23 @@
+  figure -> figures/m1_segment_error.png
+  figure -> figures/m2_m3_steering_error_force.png
+  figure -> figures/m4_contact_curves.png
+  figure -> figures/m4_maps.png
+  figure -> figures/m4_validation.png
+M4 refinement and averaging complete.
+M5 40 mT at 75 deg: 264.3 +/- 7.2 mm^3
+M5 50 mT at 75 deg: 281.1 +/- 6.4 mm^3
+M5 60 mT at 75 deg: 293.6 +/- 5.1 mm^3
+M5 70 mT at 75 deg: 306.6 +/- 9.7 mm^3
+M5 80 mT at 75 deg: 315.3 +/- 4.8 mm^3
+M5 90 mT at 75 deg: 322.5 +/- 8.8 mm^3
+M5 100 mT at 75 deg: 329.2 +/- 5.7 mm^3
+M5 110 mT at 75 deg: 334.9 +/- 7.5 mm^3
+M5 120 mT at 75 deg: 338.2 +/- 10.5 mm^3
+M5 130 mT at 75 deg: 344.5 +/- 7.2 mm^3
+M5 140 mT at 75 deg: 346.7 +/- 6.3 mm^3
+M5 150 mT at 75 deg: 350.1 +/- 6.9 mm^3
+M5 160 mT at 75 deg: 353.2 +/- 10.1 mm^3
+Selected tested field: 110 mT. Square-contact reference: 382.3 mm^3.
+  figure -> figures/m5_design_tradeoff.png
+
+Exit status: 0

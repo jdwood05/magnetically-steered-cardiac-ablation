@@ -1,0 +1,2 @@
+field_mT,command_deg,achieved_deg,angle_error_deg,torque_mNm,per_turn_current_A,coil_power_W,pair_power_W,axial_force_N,free_convection_rise_K,depth_mm,cells_per_radius,step_mm,impedance_ohm,current_A,total_rf_W,myocardium_W,blood_W,myocardium_pct,proxy_mm3
+80.0,0,0.0,0.0,0.0,200.90071790000965,1464.1972272571832,2928.3944545143663,696.5783358110755,262.60822749366196,1.66,24,0.08333333333333333,61.18809297107881,0.4085762243287515,10.214405608218788,3.997666439480194,6.216739168738594,39.13753372260411,382.2543769563205

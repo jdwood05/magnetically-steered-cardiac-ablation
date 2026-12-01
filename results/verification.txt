@@ -1,0 +1,209 @@
+Linux x86_64, Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8, pytest 9.2.0
+
+> python -m pip install -r requirements.txt
+Exit status: 0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: numpy>=1.24 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from -r requirements.txt (line 1)) (2.3.5)
+Requirement already satisfied: scipy>=1.10 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from -r requirements.txt (line 2)) (1.17.0)
+Requirement already satisfied: matplotlib>=3.7 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from -r requirements.txt (line 3)) (3.10.8)
+Requirement already satisfied: pytest>=7.0 in /home/agent/.local/lib/python3.12/site-packages (from -r requirements.txt (line 4)) (9.2.0)
+Requirement already satisfied: contourpy>=1.0.1 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from matplotlib>=3.7->-r requirements.txt (line 3)) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from matplotlib>=3.7->-r requirements.txt (line 3)) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from matplotlib>=3.7->-r requirements.txt (line 3)) (4.61.1)
+Requirement already satisfied: kiwisolver>=1.3.1 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from matplotlib>=3.7->-r requirements.txt (line 3)) (1.4.9)
+Requirement already satisfied: packaging>=20.0 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from matplotlib>=3.7->-r requirements.txt (line 3)) (26.4)
+Requirement already satisfied: pillow>=8 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from matplotlib>=3.7->-r requirements.txt (line 3)) (13.0.0)
+Requirement already satisfied: pyparsing>=3 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from matplotlib>=3.7->-r requirements.txt (line 3)) (3.3.2)
+Requirement already satisfied: python-dateutil>=2.7 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from matplotlib>=3.7->-r requirements.txt (line 3)) (4.0.0)
+Requirement already satisfied: iniconfig>=2 in /home/agent/.local/lib/python3.12/site-packages (from pytest>=7.0->-r requirements.txt (line 4)) (2.3.1)
+Requirement already satisfied: pluggy<2,>=1.6 in /home/agent/.local/lib/python3.12/site-packages (from pytest>=7.0->-r requirements.txt (line 4)) (1.7.0)
+Requirement already satisfied: pygments>=2.15 in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from pytest>=7.0->-r requirements.txt (line 4)) (2.21.0)
+Requirement already satisfied: tzdata in /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages (from python-dateutil>=2.7->matplotlib>=3.7->-r requirements.txt (line 3)) (2026.6)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+
+
+> python check.py
+Exit status: 0
+==========================================================================
+
+Milestone 1 - the navigation field
+  [ ok ] 1. field at the centre of a loop equals mu0 I / 2a
+  [ ok ] 2. field along the axis matches Eq. (5.34)
+  [ ok ] 3. on the axis, Bx and By vanish by symmetry
+  [ ok ] 4. the coil pair gives 79.6 mT at the centre
+  [ ok ] 5. the field is flat to about 0.05 % over +-50 mm
+  [ ok ] 6. more segments means less error
+
+Milestone 2 - force and torque on the tip
+  [ ok ] 1. the tip magnet has a moment of 13 mA*m^2
+  [ ok ] 2. the equivalent loop has the same moment as the slug
+  [ ok ] 3. a closed loop in a uniform field feels no net force (Eq. 5.11)
+  [ ok ] 4. the torque integral agrees with m x B (Eq. 5.20)
+  [ ok ] 5. no torque when the magnet already points along B
+  [ ok ] 6. a 60 degree command reaches about 30 degrees
+
+Milestone 3 - what the field costs
+  [ ok ] 1. 50 m of 2 cm copper is 6.9e-4 ohm (Exercise 4-14)
+  [ ok ] 2. 1 A at 1 m gives 2e-7 N/m (Eq. 5.41)
+  [ ok ] 3. coil dissipation is about 1.45 kW
+  [ ok ] 4. doubling the current quadruples the heat
+  [ ok ] 5. the coils pull together with about 690 N
+  [ ok ] 6. force follows I^2, and the temperature rise is reported
+
+Milestone 4 - current in tissue
+  [ ok ] 1. the harmonic mean is right
+  [ ok ] 2. with one conductivity, Z approaches the closed form
+  [ ok ] 3. with the sphere on the interface, Z approaches the closed form
+  [ ok ] 4. the power splits as sigma_myo : sigma_blood
+  [ ok ] 5. tangential E carries across the interface (Section 4-8)
+  [ ok ] 6. halving the cell size halves the error
+  [ ok ] 7. pushing the tip into tissue raises the impedance
+
+Milestone 5 - the whole chain
+  [ ok ] 1. the whole chain runs and returns sensible numbers
+  [ ok ] 2. more field means a smaller aiming error
+  [ ok ] 3. deeper contact makes a bigger lesion
+  [ ok ] 4. at the steepest command, more field buys more lesion
+
+--------------------------------------------------------------------------
+  29 of 29 checks pass   |   0 not written yet   |   0 written but wrong
+  All checks pass.  Run the milestone scripts and write the report.
+==========================================================================
+
+
+> python -m pytest -q
+Exit status: 0
+.............................                                            [100%]
+29 passed in 2.28s
+
+
+> python scripts/m0_warmup.py
+Exit status: 0
+the wire was cut into 200 pieces, each described by 3 numbers (x, y, z)
+
+  r (mm)   |B| computed (uT)   mu0 I/2pi r (uT)   difference
+      20          99.977           100.000         -0.02 %
+      50          39.950            40.000         -0.12 %
+     100          19.901            20.000         -0.50 %
+     200           9.806            10.000         -1.94 %
+
+The field points along +y at a point on the +x axis, as the right-hand
+rule says: B at r = 20 mm is (+0.00e+00, +1.00e-04, +0.00e+00) T
+  figure -> figures/m0_warmup.png
+
+TODO 1.  Change N_SEG at the top of this file from 200 to 4 and run it again.
+         The wire is now a crude 4-piece zig-zag.  How big does the error get?
+         Put it back to 200 afterwards.
+
+TODO 2.  Change LENGTH from 2.0 to 0.2 m and run again.  The closed form is for
+         an INFINITE wire, so the computed field should now fall short of it.
+         At which radius does the disagreement pass 10 %?
+
+TODO 3.  Open emlab/warmup.py and find step 4 of wire_field.  Swap the two
+         arguments of np.cross so it reads np.cross(R, seg_vec[None, :, :]).
+         Run again: every sign flips, because A x B = -(B x A).  Put it back.
+         This is the single most common bug in Milestone 1.
+
+
+
+> python scripts/m1_navigation_field.py
+Exit status: 0
+coil: a = 350 mm, d = 350 mm, N = 155, I = 200 A  ->  NI = 31000 A-turns
+centre field      : 79.642 mT   closed form 79.641 mT   error 0.001 %
+segment convergence at z = 100 mm on the axis of one loop:
+     24 segments   error   1.24424 %
+     48 segments   error   0.30912 %
+     96 segments   error   0.07716 %
+    192 segments   error   0.01928 %
+    384 segments   error   0.00482 %
+    768 segments   error   0.00121 %
+uniformity +-50 mm: 0.0469 %  (single coil 2.98 %)
+uniformity in the +-50 mm cube: 0.249 %
+  figure -> figures/m1_navigation_field.png
+
+
+> python scripts/m2_steering.py
+Exit status: 0
+tip magnet: r = 1.0 mm, L = 4.0 mm, m = 13.00 mA.m^2
+shaft stiffness k = 1.00 mN.m/rad
+net force in a uniform field : 3.545e-16 N  (must be ~0)
+torque, loop integral        : -0.4961 mN.m
+torque, m x B                : -0.4961 mN.m  (agree to 0.01 parts in 10^3)
+m|B| at the baseline field   : 1.03 mN.m
+
+commanded -> achieved (deg):
+     40 mT :  30 ->  10.1   60 ->  19.4   75 ->  23.4
+     80 mT :  30 ->  15.2   60 ->  29.9   75 ->  36.8
+    160 mT :  30 ->  20.2   60 ->  40.3   75 ->  50.1
+  figure -> figures/m2_steering.png
+
+
+> python scripts/m3_coil_budget.py
+Exit status: 0
+conductor length per coil : 340.9 m
+resistance per coil       : 36.28 mohm
+dissipation per coil      : 1.451 kW   (both coils 2.90 kW)
+current density           : 1.23 A/mm^2
+force between the coils   : 690.3 N (attractive)
+lumped free-convection dT : 260 K  -> cannot run uncooled
+Ulaby 4-14 check          : 6.86e-4 ohm
+ampere definition check   : 2.00e-07 N/m
+  figure -> figures/m3_coil_budget.png
+
+
+> python scripts/m4_tissue.py
+Exit status: 0
+closed form, sphere on the interface : 60.97 ohm
+grid refinement (staircase error is first order):
+    6 cells/radius  h = 0.3333 mm   Z =  65.52 ohm   error  7.46 %
+   12 cells/radius  h = 0.1667 mm   Z =  63.35 ohm   error  3.91 %
+   24 cells/radius  h = 0.0833 mm   Z =  62.09 ohm   error  1.84 %
+   Richardson extrapolation -> residual error about 0.24 %
+   power split at hemisphere contact: 43.5 % to myocardium (sigma ratio 43.5 %)
+
+impedance 59 -> 68 ohm,  tissue share 20 -> 75 %,  lesion 232 -> 581 mm^3
+  figure -> figures/m4_tissue.png
+
+
+> python scripts/m5_system.py
+Exit status: 0
+
+B = 40 mT
+  cmd(deg)  error(deg)  depth(mm)   Z(ohm)   tissue(%)   lesion(mm^3)
+      15        9.9       1.61       62.1      38.4         368.7
+      30       19.9       1.44       61.7      36.2         353.7
+      45       30.1       1.17       61.6      33.1         327.6
+      60       40.6       0.78       60.4      28.5         296.8
+      75       51.6       0.27       59.5      23.2         257.0
+  lesion 369 -> 257 mm^3 across the sweep (worst case 257)
+
+B = 80 mT
+  cmd(deg)  error(deg)  depth(mm)   Z(ohm)   tissue(%)   lesion(mm^3)
+      15        7.4       1.63       61.9      38.6         371.2
+      30       14.8       1.54       61.7      37.9         366.3
+      45       22.3       1.39       61.7      35.9         350.5
+      60       30.1       1.17       61.6      33.1         327.6
+      75       38.2       0.88       60.5      29.9         310.5
+  lesion 371 -> 311 mm^3 across the sweep (worst case 311)
+
+B = 160 mT
+  cmd(deg)  error(deg)  depth(mm)   Z(ohm)   tissue(%)   lesion(mm^3)
+      15        4.9       1.65       62.1      38.9         371.2
+      30        9.8       1.61       62.1      38.4         368.7
+      45       14.7       1.54       61.8      37.9         365.3
+      60       19.7       1.44       61.7      36.2         353.7
+      75       24.9       1.32       61.4      34.8         343.1
+  lesion 371 -> 343 mm^3 across the sweep (worst case 343)
+
+What the field costs at each level (per coil):
+     40 mT  ->  I = 100.5 A   P =  0.37 kW   F =    174 N
+     80 mT  ->  I = 201.0 A   P =  1.47 kW   F =    697 N
+    160 mT  ->  I = 402.0 A   P =  5.86 kW   F =   2789 N
+  figure -> figures/m5_system.png
+
+
+Supplemental checks
+Warmup cross-product reversal: B_y +99.977 -> -99.977 uT.
+M4 flux check at 1.11 mm: face flux 0.409518043420 A, P/V 0.409518043420 A.
