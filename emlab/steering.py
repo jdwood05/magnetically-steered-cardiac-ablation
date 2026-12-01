@@ -7,7 +7,7 @@ dipole formula.  Everything here is short; the longest function is six lines.
     python check.py 2
 """
 
-# Course team: Jamison Wood, [add remaining group members]
+# Course team: Jamison Wood, Quentin Hamilton
 
 import numpy as np
 
