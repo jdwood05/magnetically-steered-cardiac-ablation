@@ -1,5 +1,4 @@
 """Milestone 3 — price the field: dissipation, current density, coil force."""
-"""Authors: Jamison Wood, Quentin Hamilton"""
 
 import _bootstrap  # noqa: F401
 from _bootstrap import FIGDIR
