@@ -9,7 +9,7 @@ which current belongs where before you write it.
     python check.py 3
 """
 
-# Course team: Jamison Wood, [add remaining group members]
+# Course team: Jamison Wood, Quentin Hamilton
 
 import numpy as np
 
